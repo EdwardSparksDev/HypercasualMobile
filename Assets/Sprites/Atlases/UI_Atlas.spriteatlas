@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!687078895 &4343727234628468602
+SpriteAtlas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: UI_Atlas
+  m_EditorData:
+    serializedVersion: 2
+    textureSettings:
+      serializedVersion: 2
+      anisoLevel: 1
+      compressionQuality: 50
+      maxTextureSize: 2048
+      textureCompression: 0
+      filterMode: 1
+      generateMipMaps: 0
+      readable: 0
+      crunchedCompression: 0
+      sRGB: 1
+    platformSettings: []
+    packingSettings:
+      serializedVersion: 2
+      padding: 4
+      blockOffset: 1
+      allowAlphaSplitting: 0
+      enableRotation: 1
+      enableTightPacking: 1
+      enableAlphaDilation: 0
+    secondaryTextureSettings: {}
+    variantMultiplier: 1
+    packables:
+    - {fileID: 2800000, guid: cfd802e0fdc74b94d94aa2e7d9915641, type: 3}
+    - {fileID: 2800000, guid: 8d516e3ffa3d92e4f878baa52a019528, type: 3}
+    - {fileID: 2800000, guid: a602ae1d9aba94043b6b915b0e2f4f71, type: 3}
+    - {fileID: 2800000, guid: 1a2187ca6e1332249af883f26950169c, type: 3}
+    - {fileID: 2800000, guid: 999d848d2ed1a3a4d94ba551a676bb40, type: 3}
+    - {fileID: 2800000, guid: c8f0a236bcc4660469ffa90c30f0fd73, type: 3}
+    - {fileID: 2800000, guid: 2e04c7f3729242949a893ec36c309bce, type: 3}
+    - {fileID: 2800000, guid: d4205dd366812b34cae41f90dcf74410, type: 3}
+    - {fileID: 2800000, guid: c3d63ace79fb94f42b792024086ba7ef, type: 3}
+    - {fileID: 2800000, guid: c659fa57112a5fa4cbab7a9ca4096907, type: 3}
+    - {fileID: 2800000, guid: 8994f0e5634671947874586a57df3fe8, type: 3}
+    - {fileID: 2800000, guid: 6d1998d34bc107d42b963261ce66446b, type: 3}
+    - {fileID: 2800000, guid: 4158b61a03b5f9b4593ec4d58f7016b6, type: 3}
+    bindAsDefault: 1
+    isAtlasV2: 0
+    cachedData: {fileID: 0}
+    packedSpriteRenderDataKeys: []
+  m_MasterAtlas: {fileID: 0}
+  m_PackedSprites: []
+  m_PackedSpriteNamesToIndex: []
+  m_RenderDataMap: {}
+  m_Tag: UI_Atlas
+  m_IsVariant: 0
